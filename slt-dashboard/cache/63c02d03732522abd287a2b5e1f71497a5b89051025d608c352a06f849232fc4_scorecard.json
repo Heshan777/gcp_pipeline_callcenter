@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "Agent did not use the required greeting, pre-close, ending, CSAT transfer, or 'Sir/Madam' phrases."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "Agent did not transfer to CSAT."
+    },
+    {
+      "criterion": "Was the agent answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent responded promptly to customer's questions."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 0,
+      "reason": "The agent was being interviewed by the customer and did not ask questions to understand a customer requirement."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "Agent provided clear and detailed information in response to all questions."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 0,
+      "reason": "The call context is an interrogation, not a standard service call, so no call center service process or guidelines were followed by the agent."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "This criterion is not applicable as the call is not about lodging a complaint by or for a customer."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No holds were taken during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Agent remained patient and cooperative throughout the questioning."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent listened attentively and responded directly to all questions."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The agent's responses were clear and did not disrupt the flow of the customer's questioning, though the agent was not actively maintaining the flow."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 0,
+      "reason": "This criterion is not applicable as the agent was providing personal information and not performing an information search."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent maintained a professional demeanor and answered all questions directly and calmly."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 8,
+      "reason": "Agent's responses were consistently clear and articulate."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 6,
+      "reason": "Agent was polite and cooperative, though the context did not allow for typical customer friendly or service attitude demonstrations."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided all the requested information regarding the incident, effectively resolving the customer's (lawyer's) immediate need for details."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": false,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 66,
+  "overall_assessment": "Call evaluated in Sinhala. Total score: 66/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Sinhala"
+}

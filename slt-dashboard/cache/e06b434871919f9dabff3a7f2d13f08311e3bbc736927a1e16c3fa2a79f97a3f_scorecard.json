@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "Agent missed 'I am' in the greeting and did not use the pre-close question 'Is there anything else I can help you with?'"
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 1,
+      "reason": "Agent used 'Please hold on sir' at the end, which aligns with the C-Sat transfer prompt."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent answered the call immediately at 0.0s."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "Agent effectively understood customer requirements and clarified details throughout the call, addressing multiple inquiries."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "Agent provided accurate and comprehensive information regarding connection charges, package costs, landline details, and installation timelines."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 8,
+      "reason": "Agent generally followed the service process by addressing all customer inquiries systematically, though there were minor deviations in script adherence."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "No complaints were lodged during this call, so the agent's handling of complaints cannot be assessed. Full points are given as there was no opportunity to fail."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent used a necessary hold for information retrieval (14.9s) and kept it brief, well within the 45-second limit."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Agent demonstrated patience by calmly re-explaining information and addressing repetitive customer queries without frustration."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent actively listened and responded appropriately to all customer inquiries, demonstrating good attentiveness."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The call maintained a smooth and logical flow, with the agent guiding the conversation effectively through various inquiries."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Information was retrieved very quickly, with the only hold lasting less than 15 seconds."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent maintained a professional demeanor and tone throughout the call, addressing the customer respectfully."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "Agent's communication was clear, articulate, and easy to understand, ensuring effective information exchange."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "Agent displayed a polite and helpful attitude, consistently using 'sir' and patiently assisting the customer."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "All customer inquiries were fully addressed and resolved during this single call, achieving first call resolution."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": true,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 95,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 95/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

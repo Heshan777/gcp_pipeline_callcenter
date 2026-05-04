@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "Agent failed to use the full greeting script, did not break a long hold within 45 seconds, and missed pre-close and proper ending/CSAT transfer."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not prompt for an IVR C-Sat transfer at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call promptly at 2.9 seconds."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent asked for necessary details but initially misunderstood the customer's package request and seemed confused about the package change history, leading to a prolonged discussion."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 3,
+      "reason": "The agent provided inaccurate information about the customer's package request and was unable to provide a clear resolution or sufficient information regarding the package change, escalating the issue without a direct answer."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent followed some basic processes like asking for details and using hold, but failed to adhere to script standards and proper hold time management. The issue was escalated without resolution."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 2,
+      "reason": "The agent took down details for a supervisor to investigate the unauthorized package change, which is a form of lodging a complaint, but the process was not clearly communicated or handled as a formal complaint lodging."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The agent had one hold exceeding 45 seconds (57.2s), failing to break the long hold within the stipulated time."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient demeanor throughout the call, even when the customer was correcting information."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The agent showed some attentiveness but initially seemed to misinterpret the customer's statement about the package change, leading to confusion."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The call flow was not smooth due to the agent's initial misunderstanding of the customer's issue, a prolonged hold, and the inability to provide an immediate resolution."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 1,
+      "reason": "The agent required two holds, one of which was lengthy, and still could not retrieve sufficient information to resolve the customer's query, indicating slow and ineffective information search."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 4,
+      "reason": "While the agent used \"sir\" and maintained a polite tone, the overall handling was less professional due to script non-compliance, a long hold, and the inability to resolve the core issue."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 6,
+      "reason": "The agent's articulation and rate of speech were generally clear, though the initial greeting was slightly awkward."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 6,
+      "reason": "The agent was polite and used \"sir\" consistently, but the overall customer service attitude was impacted by the inability to resolve the issue and a prolonged hold."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent did not provide first call resolution; the issue was escalated to a supervisor for investigation, and the customer was informed they would be contacted later."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 49,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 49/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

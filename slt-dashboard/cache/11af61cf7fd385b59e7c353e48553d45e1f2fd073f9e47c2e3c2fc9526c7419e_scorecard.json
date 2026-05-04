@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent failed to use the complete greeting ('I am' was missing), did not break a long hold within 45 seconds, used an incorrect phrase for thanking the customer after hold ('Thanks for your line' instead of 'Thank you for being on hold'), and missed the pre-close and ending/CSAT transfer scripts."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not prompt for an immediate IVR C-Sat transfer at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call promptly at 1.4 seconds."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent effectively asked for necessary information (phone number) and clearly understood the customer's primary requirement regarding temporary disconnection and subsequent queries about charges and process."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 8,
+      "reason": "The agent initially provided somewhat confusing information regarding the charges for service vacation, but clarified it later in the call. All subsequent information regarding monthly fees, reconnection charges, pro-rata billing, and the need to contact the branch for application was accurate and sufficient."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent followed the service process to address the customer's request for temporary disconnection, providing relevant information and next steps. However, adherence to call handling guidelines, particularly regarding hold procedures and mandatory scripts, was lacking."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "This criterion is not applicable as the customer was making an inquiry, not lodging a complaint."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The agent placed the customer on hold for 58 seconds without breaking the hold within the 45-second limit."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent demonstrated patience throughout the call, addressing all customer queries and clarifications without showing any signs of frustration."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent actively listened to the customer's evolving requirements and follow-up questions, demonstrating good attentiveness throughout the interaction."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The call generally flowed well, with the agent guiding the conversation from problem identification to resolution. However, a prolonged hold and initial confusion regarding charges slightly disrupted the smoothness."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 2,
+      "reason": "The agent required a relatively long hold (58 seconds) to retrieve information about the service vacation and also took time to search for the branch contact number, indicating a less than optimal speed in information retrieval."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The agent maintained a generally professional demeanor and tone, using appropriate honorifics. However, deviations from mandatory call center scripts (e.g., greeting, hold phrase, ending) slightly reduced the overall level of professionalism."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's articulation was clear, the rate of speech was appropriate, and voice projection was good, ensuring the customer could easily understand the information provided."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent consistently displayed a polite and customer-friendly attitude, patiently addressing all inquiries and maintaining a helpful demeanor throughout the call."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent successfully resolved the customer's primary inquiry regarding temporary disconnection, providing all necessary information, clarifying charges, and outlining the next steps, leading to a complete resolution in a single call."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 79,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 79/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

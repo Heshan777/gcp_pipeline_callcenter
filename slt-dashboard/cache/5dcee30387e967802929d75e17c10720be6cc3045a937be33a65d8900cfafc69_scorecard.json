@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent failed to use the full standard greeting 'Ayubowan, I am [Agent Name], How may I help you?'."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The call did not progress to the point where the IVR CSAT script would be used."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call promptly."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 0,
+      "reason": "The agent has not yet asked any questions to understand the customer's specific internet connection issue."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 0,
+      "reason": "No information was provided to the customer."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent failed to adhere to the standard greeting process, indicating a lack of adherence to guidelines."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "The call did not progress to the point of lodging a complaint."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was used in this short interaction."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 0,
+      "reason": "The call was too short to assess the agent's patience."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The call was too short to fully assess attentiveness and listening skills beyond the initial acknowledgement."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The call was too short to assess the smooth flow."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 0,
+      "reason": "No information search was performed."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 2,
+      "reason": "While the agent's tone was generally professional, the non-compliance with the standard greeting script detracts from overall professionalism."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's articulation and rate of speech were clear for the spoken line."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent's tone was polite, but the failure to use the full standard greeting impacts the overall customer service attitude from a strict QA perspective."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The call did not progress to a resolution."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": false,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 26,
+  "overall_assessment": "Call evaluated in English. Total score: 26/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "English"
+}

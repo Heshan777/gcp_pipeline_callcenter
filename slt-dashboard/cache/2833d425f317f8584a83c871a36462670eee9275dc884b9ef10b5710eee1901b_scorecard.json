@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent missed using the pre-close standard question, indicating a failure to use standards throughout the call."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 1,
+      "reason": "The agent correctly prompted for CSAT transfer at the end of the call by saying 'Please hold and rate this call sir'."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent's greeting was immediate and standard, indicating a prompt answer."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 2,
+      "reason": "The agent did not ask clarifying questions to fully understand the customer's specific promotion details or the form error, instead quickly redirecting to another department."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 5,
+      "reason": "Agent provided accurate information (standard connection fee, department number) but it was not sufficient as the customer had to call another number for their specific promotion query, indicating a lack of comprehensive information or resolution."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "Agent followed a process of redirecting to a specialized department for area promotions, but did not attempt to gather more details or resolve the query directly, which might indicate a rigid adherence without full problem-solving."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "The call was not for lodging a complaint, so this criterion is not applicable in a negative sense."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was placed during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Agent maintained a patient demeanor throughout the call."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 4,
+      "reason": "Agent listened to the core request (fiber, Wattala, promotion) but did not fully engage with the details of the customer's experience (form error, specific ad details) to offer a more direct solution."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The call flow was somewhat abrupt, with the agent quickly redirecting the customer to another department rather than attempting a more comprehensive resolution within the current interaction."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Agent provided information (connection fee, department number) promptly without any noticeable delay."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent maintained a professional tone and addressed the customer respectfully."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 6,
+      "reason": "Agent's articulation was generally clear, though some grammatical phrasing was slightly awkward, it did not significantly impede understanding."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 5,
+      "reason": "Agent was polite and professional, but the quick redirection to another department without attempting to fully resolve the customer's specific query (promotion details, form error) directly impacted the perception of a proactive customer service attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent did not provide a first call resolution, as the customer was redirected to call another department for their specific promotion query."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": true,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": true,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 62,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 62/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent used the correct greeting, 'Sir/Madam', and 'Sorry' was not needed. However, the pre-close, ending, and CSAT transfer scripts were not used, indicating standards were not used throughout."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The call did not reach the point of CSAT transfer, so the script was not followed."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered immediately at 0.0s, demonstrating promptness."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent asked relevant questions to understand the customer's interest in fiber packages, clarify details, and later to retrieve account details and troubleshoot current package issues effectively."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided comprehensive and accurate details about the new fiber unlimited package, including voice, internet, speed limits, and post-limit behavior. They also accurately compared it to the customer's existing package."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent followed a logical process of inquiry, information provision, account verification, and comparison, adhering well to service guidelines."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "No complaints were lodged during the call, so this criterion is not applicable in a negative sense."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent did not place the customer on hold at any point during the call, thus avoiding unnecessary holds."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent was consistently patient, explaining details clearly and repeatedly when the customer had doubts, and did not rush the customer."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent actively listened to customer questions and concerns, responding directly and appropriately to all inquiries."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The conversation flowed logically from the initial inquiry about new packages to detailed explanations, then to account-specific comparison and troubleshooting."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent quickly retrieved and provided information about both the new packages and the customer's existing plan without significant delays."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent maintained a professional demeanor, tone, and language throughout the interaction."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's explanations were clear, concise, and easy for the customer to understand, even when discussing technical details."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was consistently polite, used 'සර්' appropriately, and demonstrated a helpful and friendly customer service attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 8,
+      "reason": "The primary reason for the call (understanding new fiber packages) was fully addressed. However, a new issue regarding the customer's current package performance arose towards the end, which the agent was still investigating when the transcript ended, preventing a complete FCR for all emergent issues."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": true,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 94,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 94/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

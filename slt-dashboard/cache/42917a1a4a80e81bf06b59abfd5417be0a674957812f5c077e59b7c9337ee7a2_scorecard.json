@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent did not use any standard greetings or phrases. The agent's opening sounded like they were the customer, not an agent."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The call ended with a transfer request, and the agent did not prompt for CSAT."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent's opening was not an answering prompt; instead, the agent asked a question, sounding like a customer."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 2,
+      "reason": "The agent asked questions but demonstrated a significant lack of basic product knowledge, requiring the customer to explain fundamental concepts like what a router is and the difference between SLT and Mobitel offerings for phone SIMs."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent did not provide any information; all relevant details were provided by the customer."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent failed to follow basic service processes, including a proper greeting, providing information, and demonstrating adequate product knowledge."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "No complaint was lodged during this call."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent did not place the customer on hold. The customer initiated the hold for transfer."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient tone despite confusion and lack of knowledge."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 2,
+      "reason": "While the agent listened enough to ask follow-up questions, many questions indicated a fundamental lack of understanding of the product, suggesting poor comprehension despite listening."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The call flow was severely disrupted by the agent's initial confusion, lack of product knowledge, and the need for the customer to explain basic concepts."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 0,
+      "reason": "The agent did not perform any information search; all information was provided by the customer."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent's initial greeting was unprofessional, and the significant lack of product knowledge, requiring the customer to explain basic concepts, was highly unprofessional."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 4,
+      "reason": "While articulation and rate of speech were acceptable, the content of the agent's interaction was often confusing and demonstrated a lack of clarity in understanding the customer's query."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 2,
+      "reason": "The agent was not rude but lacked a proactive, customer-friendly attitude due to significant confusion and lack of product knowledge. The agent also failed to use 'Sir/Madam'."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent could not resolve the customer's query and initiated a transfer to Mobitel."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": false,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 20,
+  "overall_assessment": "Call evaluated in Sinhala. Total score: 20/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Sinhala"
+}

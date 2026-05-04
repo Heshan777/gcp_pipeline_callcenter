@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent's greeting 'I'm an agent' was not the exact 'I am' required by the standard. The pre-close question was also missed."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 1,
+      "reason": "The agent prompted for CSAT transfer at the end of the call ('Please hold and rate this call, sir.')."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered promptly at the beginning of the call."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent clearly understood the customer's requirement for a fiber connection in Wattala based on an area promotion."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 8,
+      "reason": "The agent accurately confirmed Wattala coverage and provided the correct contact number for the relevant department to handle the area promotion. However, the information was not fully sufficient as the customer had to make another call for resolution."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent correctly identified the query as an area promotion and followed the process by referring the customer to the specialized department."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "The call was not related to lodging a complaint, so this criterion was not applicable."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was used during the call, thus no issues with hold handling occurred."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient and calm demeanor throughout the interaction."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent listened attentively and accurately grasped the customer's query regarding the fiber connection and Wattala promotion."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The call progressed smoothly without any awkward pauses or interruptions."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent quickly identified the appropriate department and provided the referral number without delay."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent maintained a professional tone and communication throughout the call, using 'sir' appropriately."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's speech was clear, well-articulated, and easy to understand."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was polite, used 'Ayubowan' and 'sorry' appropriately, and demonstrated a helpful attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent referred the customer to another department, requiring the customer to make a second call to resolve their query, thus not achieving First Call Resolution."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": true,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 81,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 81/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

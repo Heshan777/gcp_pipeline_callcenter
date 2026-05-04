@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent missed several mandatory scripting elements including pre-close, ending, and CSAT transfer."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not transfer the customer to the CSAT survey at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call immediately at 0.0 seconds."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent asked relevant questions (connection number, owner name) and clearly understood all customer requirements regarding package details, taxes, PEO TV, and upgrade process."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided accurate and sufficient information for all customer queries, including package details, tax rates, PEO TV rental, total bill, upgrade process, and billing implications."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent followed standard procedures for customer identification, hold handling, and explaining the package upgrade process and billing."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "No complaints were lodged during this call, so the agent had no opportunity to demonstrate adherence to this process. Full points are awarded as there were no issues."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Both holds were necessary for information retrieval and were well within the 45-second limit (15.4s and 30.6s)."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient and helpful demeanor throughout the call, even when explaining complex billing details."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent actively listened to the customer's needs and responded accurately to all questions and clarifications."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The call flowed smoothly and logically, with no awkward pauses or interruptions."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Information searches were conducted quickly and efficiently, with hold times of 15.4s and 30.6s."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent maintained a professional tone, used 'sir' consistently, and handled all interactions professionally."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's speech was clear, and all information and explanations were conveyed without ambiguity."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was polite, used 'sir' consistently, and demonstrated a helpful and customer-friendly attitude throughout the call."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided all necessary information regarding the package, taxes, PEO TV, and the exact steps required for the customer to upgrade their package, thus providing a complete resolution path."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": true,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 96,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 96/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

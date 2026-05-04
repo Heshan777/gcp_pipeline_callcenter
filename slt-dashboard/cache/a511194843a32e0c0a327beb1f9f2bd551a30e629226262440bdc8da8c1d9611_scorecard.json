@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent's greeting was incomplete, missing a mandatory phrase. The agent also failed to use pre-close, proper ending, and CSAT transfer scripts."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not prompt for an IVR CSAT transfer at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call immediately at 0.1s."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent effectively clarified the customer's initial confusion between Mobitel and SLT 4G and clearly understood the main requirement regarding signal check and connection request."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided accurate information about the connection request process, activation fees, package options, and package change flexibility."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent followed the transactional process for initiating a new connection request. However, there was a significant failure to adhere to call handling guidelines, including the incomplete greeting, lack of pre-close, and abrupt ending."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "This call was a new service request, not a complaint. Therefore, this criterion is not applicable, and the agent did not have to lodge a complaint."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was placed during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent remained patient and calm despite the customer's slight hesitations and repeated questions."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent actively listened, clarified the customer's needs, and accurately captured all required information."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The call flow was generally smooth in addressing the customer's request, but the abrupt ending without a proper closing slightly impacted the overall flow."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent provided information about the process, fees, and packages promptly without any noticeable delays for information search."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The agent maintained a professional tone and guided the customer effectively, but the abrupt ending of the call was not fully professional."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's communication was clear and easy to understand, with appropriate articulation and rate of speech based on the transcript."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 6,
+      "reason": "The agent was polite and helpful, using 'සර්' consistently. However, the lack of a 'sorry' when the customer apologized and the abrupt ending slightly detracted from a fully customer-friendly attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent successfully initiated the customer's request for a new connection and explained the complete process, leading to a first call resolution for the inquiry."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 85,
+  "overall_assessment": "Call evaluated in Sinhala. Total score: 85/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Sinhala"
+}

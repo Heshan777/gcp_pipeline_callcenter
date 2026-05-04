@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent did not use any call center standards; instead, they were singing song lyrics throughout the entire call."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not follow any IVR CSAT script as there was no customer interaction or attempt to transfer for CSAT."
+    },
+    {
+      "criterion": "Was the agent answering prompt?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent did not answer any customer query promptly; they immediately began singing song lyrics."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 0,
+      "reason": "The agent did not ask any questions or make any attempt to understand customer requirements; they only sang."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent provided no accurate or sufficient information related to customer service; they only sang song lyrics."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent completely failed to adhere to any service process or guidelines, instead singing throughout the call."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "There was no interaction related to lodging complaints, as the agent was singing."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 0,
+      "reason": "There was no hold placed or handled, as the agent was singing and did not engage in customer service."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 0,
+      "reason": "The agent did not demonstrate patience with a customer, as there was no customer interaction; they only sang."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent did not maintain attentiveness or good listening skills, as they were singing and not interacting with a customer."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent did not maintain a smooth flow of a customer service call; they only sang song lyrics."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 0,
+      "reason": "No information search was performed, as the agent was singing and not addressing customer needs."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent did not handle the customer in a professional way; singing song lyrics throughout the call is highly unprofessional for a call center agent."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 0,
+      "reason": "The agent did not interact with a customer clearly or at all in a service context; they only sang."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 0,
+      "reason": "The agent was not polite, customer-friendly, or good in customer service attitude; singing during a call is inappropriate and unprofessional."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent did not provide any resolution, as there was no customer interaction or problem addressed."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": false,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 0,
+  "overall_assessment": "Call evaluated in English. Total score: 0/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "English"
+}

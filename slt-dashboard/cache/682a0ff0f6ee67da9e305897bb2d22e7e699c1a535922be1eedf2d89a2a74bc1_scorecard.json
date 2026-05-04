@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent missed several key script elements including the full greeting, pre-close question, and call ending with CSAT transfer. The hold time also slightly exceeded the 45-second limit."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not prompt for an IVR CSAT transfer at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered promptly at 2.2 seconds."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent effectively asked clarifying questions to understand the customer's needs regarding PTV packages, current package details, and the PTV disconnection process."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 8,
+      "reason": "Most information provided was accurate and sufficient, such as PTV package details and disconnection process. However, the information for the YouTube package was not fully aligned with the customer's expectation (15GB for 155 vs 20GB for 195)."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 8,
+      "reason": "The agent followed processes for customer identification and handling the PTV disconnection request. However, the call closing procedure (pre-close, ending, CSAT) was not followed."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "No complaints were lodged during this call, so this criterion is not applicable."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The agent placed the customer on hold with prior notice and retrieved the call, but the hold duration was 45.9 seconds, slightly exceeding the 45-second limit."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent remained patient and helpful throughout the interaction, even when the customer asked for clarification or corrected information."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent demonstrated good listening skills by clarifying customer needs, confirming details, and addressing multiple queries effectively."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The call generally flowed smoothly, with logical transitions between topics. A minor interruption where the customer couldn't hear was quickly resolved."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 2,
+      "reason": "The information search resulted in a hold time of 45.9 seconds, which is not exceptionally speedy, slightly exceeding the 45-second guideline."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent maintained a professional demeanor, used 'sir' appropriately, and provided clear instructions."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 6,
+      "reason": "The agent's interaction was mostly clear, but there was one instance where the customer stated they couldn't hear, which was promptly addressed by the agent."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was polite, used appropriate salutations, and maintained a customer-friendly and helpful attitude throughout the call."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 8,
+      "reason": "Most of the customer's queries were resolved or given clear next steps (e.g., PTV disconnection process). However, the discussion about the YouTube package was not fully resolved by the end of the transcript."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 78,
+  "overall_assessment": "Call evaluated in English. Total score: 78/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "English"
+}

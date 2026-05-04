@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "Agent failed to use the standard greeting, pre-close question, ending, and CSAT transfer script. Hold handling was also not compliant."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not initiate an IVR C-Sat transfer at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered promptly at the beginning of the call."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent initially misunderstood the customer's core issue (password reset vs. new login/sign up) and required multiple clarifications from the customer."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 3,
+      "reason": "The information provided was confusing and potentially inaccurate for the customer's stated problem (password reset). The agent advised creating a new account when the customer wanted to reset an existing one, leading to a workaround rather than a direct solution."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent attempted to guide the customer but the process was not clearly defined or standard for a password reset, leading to confusion and a workaround solution."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "This criterion is not applicable as the call was not about lodging a complaint."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent did not initiate any holds during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 2,
+      "reason": "The agent showed some impatience, particularly when the customer was trying to explain the password reset issue, interrupting with 'I put your point, sir.'"
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The agent demonstrated poor listening skills by repeatedly misunderstanding the customer's request for a password reset, leading to confusion and repeated explanations from the customer."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The call flow was not smooth due to the agent's initial misunderstanding of the customer's problem and the subsequent confusing instructions."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "No explicit information search was required or observed during the call."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The agent's professionalism was impacted by a somewhat dismissive tone and failure to fully understand the customer's issue, leading to frustration."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent's articulation and clarity of instructions were poor, especially when explaining the app navigation and password reset process, leading to customer confusion."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent's politeness was present with the use of 'sir' but overall customer service attitude was lacking due to poor listening, confusing instructions, and a somewhat dismissive tone."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent provided a workaround (creating a new account) that allowed the customer to proceed, but it was not a direct resolution to the initial request of resetting a password for an existing account."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 49,
+  "overall_assessment": "Call evaluated in English. Total score: 49/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "English"
+}

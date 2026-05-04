@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "Agent failed to use the pre-close question and did not follow the standard ending and CSAT transfer script."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not transfer the customer to the IVR CSAT survey at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 2,
+      "reason": "Agent answered at 6.6 seconds, which is not immediate."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "Agent effectively clarified the customer's initial query and understood the need to check signal availability and apply for a connection."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "Agent provided clear and accurate information regarding the signal check process, activation fees, and internet packages."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 8,
+      "reason": "Agent followed the core process for new connection requests and detail collection but failed to adhere to call closing guidelines (pre-close, ending, CSAT)."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "This call did not involve lodging a complaint, so full points are awarded as the process was not applicable."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was used during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Agent remained patient, allowing the customer to articulate their thoughts despite pauses and self-corrections."
+    },
+    {
+      "criterion": "Did Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Agent actively listened, clarified the customer's request, and accurately captured details."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The call progressed logically and smoothly without interruptions or awkward transitions from the agent's side."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "Agent provided all necessary information promptly without any noticeable delays for searching."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 4,
+      "reason": "While generally professional, the abrupt ending of the call without a proper closing reduced the overall professionalism."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "Agent's communication was clear and easy to understand based on the transcript."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 6,
+      "reason": "Agent was polite and used 'Sir,' but the lack of a proper closing and CSAT transfer detracted from a fully customer-friendly attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent successfully addressed the customer's inquiry about checking signal and applying for a connection, providing all necessary information and initiating the request."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": true,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 86,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 86/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

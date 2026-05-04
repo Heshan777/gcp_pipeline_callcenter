@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent did not use the full standard greeting (missing 'මම', 'මට පුළුවන් ඔබට සහය වන්න'), did not use a pre-close, and did not attempt CSAT transfer."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not attempt to transfer the customer for CSAT feedback before ending the call."
+    },
+    {
+      "criterion": "Was the agent answering prompt?",
+      "weight": 6,
+      "score": 2,
+      "reason": "There were noticeable delays in the agent's responses, specifically 6.9 seconds after the initial customer query and 4.8 seconds after a follow-up question, which is not consistently prompt."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent effectively asked for the account holder's name to identify the customer's account and clearly understood the customer's need regarding the disconnected line and activation amount."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided the correct total outstanding amount and the specific amount required for line activation, which fully addressed the customer's query."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent followed the necessary steps for account identification, information retrieval, and providing payment details."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "No complaint was lodged during this call, so this criterion is not applicable."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The hold was necessary for information retrieval and lasted only 8.7 seconds, well within the 45-second limit."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient and professional demeanor throughout the interaction."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent accurately captured the customer's details and understood the core and follow-up queries, demonstrating good listening."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "Despite minor delays in answering, the call progressed logically and smoothly from greeting to resolution."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The information was retrieved very quickly, as indicated by the short hold time of 8.7 seconds."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent used polite language, including 'තැනක් ස්වාමිනේ' (Sir/Madam), and maintained a professional tone."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's speech was clear, and the information provided was easy for the customer to understand."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was polite, used appropriate greetings and closings, and maintained a helpful attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The customer's query regarding the disconnected line payment and activation was fully resolved within this single call."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 92,
+  "overall_assessment": "Call evaluated in Sinhala. Total score: 92/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Sinhala"
+}

@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent failed to use the standard 'Ayubowan' greeting, used 'Hi' instead, and did not use the pre-close or ending/CSAT script. Hold handling was also non-compliant due to excessive duration and no retrieval."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The call ended during a prolonged hold, so the CSAT transfer script was not followed."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered promptly at 2.3 seconds."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent asked relevant questions (city number, owner's name, confirmed package change) and clearly understood the customer's requirement to upgrade their fiber package."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided accurate and sufficient details about the 'Unlimited Family package,' including data limits, speed, billing cycle, and confirmed no daily or streaming limitations."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent followed most steps like gathering information and explaining the package and billing. However, the excessively long hold without a break or resolution indicates a significant deviation from service process guidelines."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "This criterion is not applicable as the call was for a package upgrade, not a complaint. The agent handled the request appropriately."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 0,
+      "reason": "The agent placed the customer on hold for over 117 seconds without breaking the hold within 45 seconds or retrieving the call, which is a significant process failure."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient demeanor throughout the interaction, even with repeated customer questions."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent demonstrated good listening skills by accurately addressing customer's specific questions about data usage, speed, and limitations."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The call flow was smooth initially, but it was severely disrupted by an excessively long hold at the end, which was not managed or resolved within the transcript."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent quickly retrieved customer account details and package information without noticeable delays."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 2,
+      "reason": "While the agent used 'Sir' and provided clear information, the failure to manage or resolve the excessively long hold at the end of the call was unprofessional."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's communication was clear and easy to understand throughout the call."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent was polite and used 'Sir,' but the extremely long and unresolved hold at the end of the call significantly detracted from a good customer service attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent initiated the package upgrade and provided details on when it would update, indicating the issue was being addressed. However, the call ended during a prolonged hold without the agent returning to confirm resolution or complete the interaction, thus not fully achieving first call resolution within the scope of the call."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 68,
+  "overall_assessment": "Call evaluated in English. Total score: 68/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "English"
+}

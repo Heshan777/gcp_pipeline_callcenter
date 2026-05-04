@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent failed to use the complete greeting ('I am' was missing), did not use the pre-close script, and did not perform the ending and CSAT transfer. While 'Ayubowan', 'How may I help you', 'Sir', and 'Sorry' were used, the significant omissions result in a score of 0 for overall standards usage."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The agent did not transfer the customer for CSAT at the end of the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call promptly."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 4,
+      "reason": "The agent asked for necessary account details. However, there were instances where the agent initially misunderstood the customer's request (e.g., 'upgraded connection' for Peo TV, and initially interpreting 'router upgrade' as 'package upgrade'), requiring the customer to clarify."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent provided accurate and sufficient details regarding Peo TV Go, smart TV application, second Peo TV connection options, and the process for router upgrades."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "While the agent followed a logical process for addressing customer queries and providing information, there was a significant failure to adhere to mandatory script elements (greeting, pre-close, ending, CSAT transfer) which are part of the service process guidelines."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 4,
+      "reason": "No complaints were lodged during this call, so this criterion is met by default."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was placed during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent remained patient throughout the call, even when clarification was needed from the customer."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The agent showed attentiveness by asking clarifying questions, but initial misunderstandings of the customer's intent (e.g., 'upgrade' for Peo TV and router) indicate some room for improvement in active listening to grasp the full scope of the customer's query upfront."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The call generally flowed smoothly, with the agent transitioning between topics effectively despite needing some clarifications."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent provided information without any noticeable delays for searching."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent maintained a professional demeanor and tone throughout the call, consistently using 'sir'."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent's speech was clear, and information was conveyed in an understandable manner."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was polite, used 'sir', and maintained a helpful and customer-friendly attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 10,
+      "reason": "All customer queries were addressed and resolved or directed to the appropriate channel (branch for router upgrade) within the call, indicating a first call resolution."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": true
+  },
+  "total_score": 85,
+  "overall_assessment": "Call evaluated in English. Total score: 85/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "English"
+}

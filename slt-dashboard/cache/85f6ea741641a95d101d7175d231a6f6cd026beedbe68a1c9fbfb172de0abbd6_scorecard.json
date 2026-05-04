@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent missed the pre-close question and did not use 'sorry' to acknowledge the customer's inconvenience with the online form error."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 1,
+      "reason": "The agent correctly prompted for CSAT transfer immediately after ending the call."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered promptly with the required greeting."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 2,
+      "reason": "The agent understood the general request for a fiber connection but failed to address the customer's specific issue of the online form error and the instruction to call 1212 for resolution, instead redirecting the customer."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 3,
+      "reason": "Information provided (connection fee, coverage, department number) was accurate but insufficient to resolve the customer's primary issue of the online form error and getting the connection processed directly within this call."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 3,
+      "reason": "The agent redirected the customer to another department instead of attempting to resolve the new connection inquiry or the online form error directly, which deviates from a customer-centric service process aiming for First Call Resolution."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "The call was not primarily for lodging a complaint, and the agent did not treat the online form error as a formal complaint to be lodged."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "No hold was placed during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent maintained a patient demeanor throughout the call."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 2,
+      "reason": "While acknowledging basic details, the agent failed to fully grasp the customer's specific issue regarding the online form error and the instruction to call 1212 for resolution, leading to a redirection."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 2,
+      "reason": "The call flow was not smooth as the agent redirected the customer to another department instead of providing a direct resolution, creating an additional step for the customer."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent quickly provided the necessary information (standard fee, department number) without any noticeable delay."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 4,
+      "reason": "Agent maintained a professional tone, but the decision to redirect the customer to another department for a new connection inquiry, especially after the customer was already redirected from an online form, was not ideal professional handling."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 6,
+      "reason": "Agent's articulation was mostly clear, and the rate of speech and voice projection were good, though a slight accent was noticeable."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 4,
+      "reason": "Agent was polite and used 'sir', but the decision to redirect the customer to another department for a new connection inquiry, rather than attempting to resolve it directly, indicates a less customer-friendly approach."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 0,
+      "reason": "The agent failed to provide First Call Resolution by redirecting the customer to another department to get the promotion through connection."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": true,
+    "hold_handling_correct": true,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": true,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 47,
+  "overall_assessment": "Call evaluated in Mixed. Total score: 47/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Mixed"
+}

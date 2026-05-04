@@ -1,0 +1,111 @@
+{
+  "criteria_scores": [
+    {
+      "criterion": "Did Agent use standards throughout the call?",
+      "weight": 3,
+      "score": 0,
+      "reason": "The agent failed to use several mandatory script standards, including the full greeting, pre-close question, and proper call ending."
+    },
+    {
+      "criterion": "Did Agent Follow the IVR C Sat script?",
+      "weight": 1,
+      "score": 0,
+      "reason": "The call ended abruptly without any prompt for an IVR CSAT transfer."
+    },
+    {
+      "criterion": "Was the answering prompt?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent answered the call immediately at 0.0s."
+    },
+    {
+      "criterion": "Did Agent ask questions and understand the customer requirement?",
+      "weight": 8,
+      "score": 6,
+      "reason": "The agent clarified the service type (SLT 4G vs Mobitel) and understood the customer's need to check signal availability. However, the initial explanation of the process was not entirely clear, requiring the customer to re-clarify."
+    },
+    {
+      "criterion": "Did the Agent provide accurate & sufficient information?",
+      "weight": 10,
+      "score": 10,
+      "reason": "The agent accurately explained the process for signal checking via the branch, provided activation fees, and package details, and confirmed package change flexibility."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Following Process and Guidelines",
+      "weight": 10,
+      "score": 5,
+      "reason": "While the agent followed the core process for taking customer details to forward to the branch, they failed to adhere to several mandatory script guidelines (greeting, pre-close, ending)."
+    },
+    {
+      "criterion": "Level of adhering to the service process - Lodging Complaints",
+      "weight": 4,
+      "score": 0,
+      "reason": "No complaints were lodged during this call, so this criterion is not applicable or demonstrated."
+    },
+    {
+      "criterion": "Did Agent avoid unnecessary hold and break long hold within 45s?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent did not place the customer on hold at any point during the call."
+    },
+    {
+      "criterion": "Was the Agent patient throughout the call?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent remained patient, even when the customer paused or needed to re-clarify information."
+    },
+    {
+      "criterion": "Did the Agent maintain attentiveness and good listening skills?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent actively listened, clarified the customer's service type, and accurately captured the required details."
+    },
+    {
+      "criterion": "Did Agent maintain the smooth flow of the call?",
+      "weight": 6,
+      "score": 4,
+      "reason": "The call flow was generally smooth, but there was a minor interruption where the customer had to re-clarify the process after the agent's initial explanation."
+    },
+    {
+      "criterion": "How speedy is the information search?",
+      "weight": 4,
+      "score": 4,
+      "reason": "The agent provided information regarding activation fees and packages without any noticeable delay."
+    },
+    {
+      "criterion": "Did Agent handle the customer in a professional way?",
+      "weight": 6,
+      "score": 6,
+      "reason": "The agent maintained a professional tone and addressed the customer respectfully using 'සර්'."
+    },
+    {
+      "criterion": "Did Agent interact with customer clearly? (Articulation, Rate of speech, Voice projection)",
+      "weight": 8,
+      "score": 8,
+      "reason": "Based on the transcript, the agent's communication appears clear and easy to understand."
+    },
+    {
+      "criterion": "Was Agent polite, customer friendly and good in customer service attitude?",
+      "weight": 8,
+      "score": 8,
+      "reason": "The agent was polite, patient, and helpful throughout the interaction, demonstrating a good customer service attitude."
+    },
+    {
+      "criterion": "Did Agent provide First Call Resolution?",
+      "weight": 10,
+      "score": 5,
+      "reason": "The agent facilitated the next step by taking details for a branch callback, but the customer's full request (signal check and router acquisition) was not resolved within this single call."
+    }
+  ],
+  "mandatory_script_compliance": {
+    "greeting_correct": false,
+    "hold_handling_correct": false,
+    "pre_close_used": false,
+    "ending_and_csat_transfer": false,
+    "used_sir_madam": true,
+    "used_sorry_when_needed": false
+  },
+  "total_score": 78,
+  "overall_assessment": "Call evaluated in Sinhala. Total score: 78/100. Assessment generated using standardized QA criteria.",
+  "detected_language": "Sinhala"
+}
